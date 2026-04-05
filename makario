@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menü</title>
+
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+    h1 {
+      color: red;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<h1> OKANIN YERİ 🍜 </h1>
+
+<h2>Yemekler</h2>
+<p>Tavuk mantar soslu fettucine alfredo - 230 TL</p>
+
+<h2>İçecekler</h2>
+<p>Kola - 60 TL</p>
+
+<a href="https://wa.me/905448594877">Sipariş Ver</a>
+
+</body>
+</html>
